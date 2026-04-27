@@ -9,7 +9,7 @@ import os
 # 将父目录加入 sys.path，确保能导入 data_layer 包（若在其他位置运行）
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from demo.retriever import retrieve
+from demo.retriever import Retriever
 
 
 def test_retrieve_mock():
@@ -17,7 +17,7 @@ def test_retrieve_mock():
     print("开始测试 retrieve 函数...")
 
     # 调用函数（任意参数均可）
-    result = retrieve(chapter="任意章节", top_k=5)
+    result = Retriever.retrieve(chapter="任意章节", top_k=5)
 
     # 验证返回值类型和内容
     assert isinstance(result, list), "返回值应为列表类型"
