@@ -32,6 +32,8 @@ The explicit column-normalized squared-distance matrices on $2^K+2$ integer poin
 
 For a specified rank-four integral trace form and marked vectors, `MarkedComplement.classification` computes the entire transporter: it consists of two explicit integer matrices. Exactly one satisfies the mixed mod-5 intertwining equation, and neither equals the pure Frobenius matrix modulo 5. A second pair has an unmarked integral isometry. For each $h\ge1$ it has an integer matrix satisfying both the isometry and vector equations modulo $5^h$ together with the same prescribed Frobenius residue modulo 5. No global integral isometry for this pair has that residue. See `MarkedComplement.marked_local_global_failure`.
 
+The local congruences admit a more specific construction. There is one fixed integral transport $A$ such that, for every $h\ge1$, a matrix $U$ preserves the form and fixes the source vector modulo $5^h$, and $AU^2$ has the prescribed Frobenius residue modulo 5. The certificate clears a denominator prime to 5 in the rational stabilizer. The corresponding global marked integral transport still does not exist. See `SquareMark.square_certificate` and `SquareMark.same_square_class_failure`.
+
 ## Reproduce the proofs
 
 This release has a dedicated branch with its own root commit. To get the proof tree directly:
