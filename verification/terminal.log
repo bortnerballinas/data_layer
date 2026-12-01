@@ -5,34 +5,28 @@ $ lake --version
 Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
 [exit 0]
 $ lake build
-✔ [3383/3404] Built LeanMathResearch.ResolventHeat (5.6s)
-ℹ [3384/3404] Built LeanMathResearch.PositiveRealization (5.7s)
-info: LeanMathResearch/PositiveRealization.lean:292:0: 'MarkedPositive.extract_internal_states' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: LeanMathResearch/PositiveRealization.lean:293:0: 'MarkedPositive.marked_language_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [3385/3404] Built LeanMathResearch.KautzCollision (6.3s)
-ℹ [3386/3404] Built LeanMathResearch.DirectedBall (7.3s)
+ℹ [3381/3405] Replayed LeanMathResearch.DirectedBall
 info: LeanMathResearch/DirectedBall.lean:193:0: 'DirectedBall.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LeanMathResearch/DirectedBall.lean:194:0: 'DirectedBall.two_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LeanMathResearch/DirectedBall.lean:195:0: 'DirectedBall.finite_exponent_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LeanMathResearch/DirectedBall.lean:196:0: 'DirectedBall.exponential_to_square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [3387/3404] Built LeanMathResearch.DirectedShift (8.1s)
-ℹ [3388/3404] Built LeanMathResearch.KWFiniteCertificate (9.3s)
+ℹ [3384/3405] Built LeanMathResearch.PositiveRealization (4.8s)
+info: LeanMathResearch/PositiveRealization.lean:292:0: 'MarkedPositive.extract_internal_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/PositiveRealization.lean:293:0: 'MarkedPositive.marked_language_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3385/3405] Built LeanMathResearch.ResolventHeat (4.9s)
+✔ [3386/3405] Built LeanMathResearch.KautzCollision (5.3s)
+ℹ [3387/3405] Built LeanMathResearch.KWFiniteCertificate (5.6s)
 info: LeanMathResearch/KWFiniteCertificate.lean:94:0: 'KWCertificate.zero_language_iff_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LeanMathResearch/KWFiniteCertificate.lean:124:0: 'KWCertificate.equal_languages_iff_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LeanMathResearch/KWFiniteCertificate.lean:157:0: 'KWCertificate.bounded_minimisation_iff_finite_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [3389/3404] Built LeanMathResearch.SICWords (11s)
-ℹ [3390/3404] Built LeanMathResearch.LinearTwoPole (10s)
+✔ [3388/3405] Built LeanMathResearch.DirectedShift (8.4s)
+✔ [3390/3405] Built LeanMathResearch.TwoPolePositiveOrder (5.6s)
+ℹ [3391/3405] Built LeanMathResearch.LinearTwoPole (7.4s)
 info: LeanMathResearch/LinearTwoPole.lean:118:0: 'LeanMathResearch.LinearTwoPole.ordinary_order' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [3391/3404] Built LeanMathResearch.DirectedClocks (13s)
-✔ [3392/3404] Built LeanMathResearch.TwoPolePositiveOrder (7.4s)
-✔ [3393/3404] Built LeanMathResearch.GraphClocks (4.0s)
-✔ [3394/3404] Built LeanMathResearch.MarkedComplement (15s)
-ℹ [3395/3404] Built LeanMathResearch.TwoLetterOrder (5.8s)
-info: LeanMathResearch/TwoLetterOrder.lean:295:0: 'TwoLetterOrder.normalized_two_letter_order' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: LeanMathResearch/TwoLetterOrder.lean:296:0: 'TwoLetterOrder.scaled_two_letter_order' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: LeanMathResearch/TwoLetterOrder.lean:297:0: 'TwoLetterOrder.two_letter_minimum_states' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [3396/3404] Built LeanMathResearch.TwoPoleOrders (4.0s)
-ℹ [3397/3404] Built LeanMathResearch.KWReactiveEncoding (9.7s)
+✔ [3392/3405] Built LeanMathResearch.DirectedClocks (12s)
+✔ [3393/3405] Built LeanMathResearch.SICWords (9.0s)
+✔ [3394/3405] Built LeanMathResearch.MarkedComplement (13s)
+ℹ [3395/3405] Built LeanMathResearch.KWReactiveEncoding (7.5s)
 info: LeanMathResearch/KWReactiveEncoding.lean:161:0: 'KWInput.explicit_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LeanMathResearch/KWReactiveEncoding.lean:162:0: 'KWInput.transition_entry' depends on axioms: [propext, Quot.sound]
 info: LeanMathResearch/KWReactiveEncoding.lean:163:0: 'KWInput.dense_size' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -41,18 +35,24 @@ info: LeanMathResearch/KWReactiveEncoding.lean:215:0: 'KWStorage.dense_payload_b
 info: LeanMathResearch/KWReactiveEncoding.lean:307:0: 'PfaBits.normalized_binary_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LeanMathResearch/KWReactiveEncoding.lean:380:0: 'PfaBits.dense_binary_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LeanMathResearch/KWReactiveEncoding.lean:469:0: 'PfaBits.complete_binary_size' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [3398/3404] Built LeanMathResearch.ComplexObstruction (4.5s)
-✔ [3399/3404] Built LeanMathResearch.OriginalProblem (4.1s)
-✔ [3400/3404] Built LeanMathResearch.SquareMark (2.4s)
-✔ [3401/3404] Built LeanMathResearch.TwoPoleSeparation (2.5s)
-ℹ [3402/3404] Built LeanMathResearch.KWReactiveMinimisation (3.5s)
+ℹ [3396/3405] Built LeanMathResearch.TwoLetterOrder (6.5s)
+info: LeanMathResearch/TwoLetterOrder.lean:295:0: 'TwoLetterOrder.normalized_two_letter_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/TwoLetterOrder.lean:296:0: 'TwoLetterOrder.scaled_two_letter_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/TwoLetterOrder.lean:297:0: 'TwoLetterOrder.two_letter_minimum_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3397/3405] Built LeanMathResearch.ComplexObstruction (2.9s)
+✔ [3398/3405] Built LeanMathResearch.GraphClocks (4.4s)
+✔ [3399/3405] Built LeanMathResearch.TwoPoleOrders (3.2s)
+✔ [3400/3405] Built LeanMathResearch.SquareMark (2.9s)
+ℹ [3401/3405] Built LeanMathResearch.KWReactiveMinimisation (3.0s)
 info: LeanMathResearch/KWReactiveMinimisation.lean:174:0: 'KWBudget.semantic_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LeanMathResearch/KWReactiveMinimisation.lean:247:0: 'KWBudget.rational_machine_iff_real_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LeanMathResearch/KWReactiveMinimisation.lean:260:0: 'KWBudget.dyadic_input_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LeanMathResearch/KWReactiveMinimisation.lean:313:0: 'KWBudget.exact_dyadic_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LeanMathResearch/KWReactiveMinimisation.lean:338:0: 'KWBudget.valid_exact_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [3403/3404] Built LeanMathResearch (1.5s)
-Build completed successfully (3404 jobs).
+✔ [3402/3405] Built LeanMathResearch.OriginalProblem (2.2s)
+✔ [3403/3405] Built LeanMathResearch.TwoPoleSeparation (2.1s)
+✔ [3404/3405] Built LeanMathResearch (1.5s)
+Build completed successfully (3405 jobs).
 [exit 0]
 $ lake env lean -DwarningAsError=true LeanMathResearch/ComplexObstruction.lean
 [exit 0]
@@ -72,6 +72,11 @@ $ lake env lean -DwarningAsError=true LeanMathResearch/DirectedClocks.lean
 [exit 0]
 $ lake env leanchecker --verbose LeanMathResearch.DirectedClocks
 replaying LeanMathResearch.DirectedClocks
+[exit 0]
+$ lake env lean -DwarningAsError=true LeanMathResearch/DirectedPolynomial.lean
+[exit 0]
+$ lake env leanchecker --verbose LeanMathResearch.DirectedPolynomial
+replaying LeanMathResearch.DirectedPolynomial
 [exit 0]
 $ lake env lean -DwarningAsError=true LeanMathResearch/DirectedShift.lean
 [exit 0]
@@ -198,6 +203,10 @@ $ lake env lean -DwarningAsError=true verification/DirectedInterlacing.lean
 'DirectedClocks.real_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
 'DirectedClocks.counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
 [exit 0]
+$ lake env lean -DwarningAsError=true verification/DirectedPolynomial.lean
+'DirectedPolynomial.polynomial_lower_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectedPolynomial.same_degree_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[exit 0]
 $ lake env lean -DwarningAsError=true verification/GraphAndGrowth.lean
 'ResolventHeat.resolvent_zeros_force_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ResolventHeat.resolvent_derivatives_force_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -270,4 +279,4 @@ $ lake env lean -DwarningAsError=true verification/TwoPoleSeparation.lean
 'TwoPoleSeparation.exceeds_every_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
 MATCHED TwoPoleSeparation.exceeds_every_budget | axioms [propext, Classical.choice, Quot.sound]
 [exit 0]
-Audited principal targets: {"AutomatonMinimisation": 6, "DirectedInterlacing": 2, "GraphAndGrowth": 21, "MarkedComplement": 6, "SICWords": 3, "SquareMark": 2, "TwoPole": 1, "TwoPoleSeparation": 1}
+Audited principal targets: {"AutomatonMinimisation": 6, "DirectedInterlacing": 2, "DirectedPolynomial": 2, "GraphAndGrowth": 21, "MarkedComplement": 6, "SICWords": 3, "SquareMark": 2, "TwoPole": 1, "TwoPoleSeparation": 1}
