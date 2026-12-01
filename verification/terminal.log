@@ -1,0 +1,98 @@
+$ lean --version
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+[exit 0]
+$ lake --version
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+[exit 0]
+$ lake build
+ℹ [3386/3389] Replayed LeanMathResearch.DirectedBall
+info: LeanMathResearch/DirectedBall.lean:193:0: 'DirectedBall.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/DirectedBall.lean:194:0: 'DirectedBall.two_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/DirectedBall.lean:195:0: 'DirectedBall.finite_exponent_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/DirectedBall.lean:196:0: 'DirectedBall.exponential_to_square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3389 jobs).
+[exit 0]
+$ lake env lean -DwarningAsError=true LeanMathResearch/ComplexObstruction.lean
+[exit 0]
+$ lake env leanchecker --verbose LeanMathResearch.ComplexObstruction
+replaying LeanMathResearch.ComplexObstruction
+[exit 0]
+$ lake env lean -DwarningAsError=true LeanMathResearch/DirectedBall.lean
+'DirectedBall.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectedBall.two_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectedBall.finite_exponent_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectedBall.exponential_to_square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+[exit 0]
+$ lake env leanchecker --verbose LeanMathResearch.DirectedBall
+replaying LeanMathResearch.DirectedBall
+[exit 0]
+$ lake env lean -DwarningAsError=true LeanMathResearch/DirectedShift.lean
+[exit 0]
+$ lake env leanchecker --verbose LeanMathResearch.DirectedShift
+replaying LeanMathResearch.DirectedShift
+[exit 0]
+$ lake env lean -DwarningAsError=true LeanMathResearch/GraphClocks.lean
+[exit 0]
+$ lake env leanchecker --verbose LeanMathResearch.GraphClocks
+replaying LeanMathResearch.GraphClocks
+[exit 0]
+$ lake env lean -DwarningAsError=true LeanMathResearch/KautzCollision.lean
+[exit 0]
+$ lake env leanchecker --verbose LeanMathResearch.KautzCollision
+replaying LeanMathResearch.KautzCollision
+[exit 0]
+$ lake env lean -DwarningAsError=true LeanMathResearch/OriginalProblem.lean
+[exit 0]
+$ lake env leanchecker --verbose LeanMathResearch.OriginalProblem
+replaying LeanMathResearch.OriginalProblem
+[exit 0]
+$ lake env lean -DwarningAsError=true LeanMathResearch/ResolventHeat.lean
+[exit 0]
+$ lake env leanchecker --verbose LeanMathResearch.ResolventHeat
+replaying LeanMathResearch.ResolventHeat
+[exit 0]
+$ lake env lean -DwarningAsError=true verification/GraphAndGrowth.lean
+'ResolventHeat.resolvent_zeros_force_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ResolventHeat.resolvent_derivatives_force_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphClocks.matrix_zeros_force_crossings' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphClocks.matrix_zeros_force_distinct_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GraphClocks.graph_centrality_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlgebraicCentrality.graphSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlgebraicCentrality.zeroOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlgebraicCentrality.loopless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlgebraicCentrality.kernelChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlgebraicCentrality.allTimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlgebraicCentrality.directedClaimFails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KautzThree.powers_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KautzThree.actual_exponential_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KautzThree.actual_collision_at_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectedBall.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectedBall.two_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectedBall.finite_exponent_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DirectedBall.exponential_to_square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlgebraicCentrality.complexKernelChain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlgebraicCentrality.noComplexDiagonalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlgebraicCentrality.conjectureCounterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+MATCHED ResolventHeat.resolvent_zeros_force_heat | axioms [propext, Classical.choice, Quot.sound]
+MATCHED ResolventHeat.resolvent_derivatives_force_heat | axioms [propext, Classical.choice, Quot.sound]
+MATCHED GraphClocks.matrix_zeros_force_crossings | axioms [propext, Classical.choice, Quot.sound]
+MATCHED GraphClocks.matrix_zeros_force_distinct_zeros | axioms [propext, Classical.choice, Quot.sound]
+MATCHED GraphClocks.graph_centrality_comparison | axioms [propext, Classical.choice, Quot.sound]
+MATCHED AlgebraicCentrality.graphSize | axioms [propext, Classical.choice, Quot.sound]
+MATCHED AlgebraicCentrality.zeroOne | axioms [propext, Classical.choice, Quot.sound]
+MATCHED AlgebraicCentrality.loopless | axioms [propext, Classical.choice, Quot.sound]
+MATCHED AlgebraicCentrality.kernelChain | axioms [propext, Classical.choice, Quot.sound]
+MATCHED AlgebraicCentrality.allTimes | axioms [propext, Classical.choice, Quot.sound]
+MATCHED AlgebraicCentrality.directedClaimFails | axioms [propext, Classical.choice, Quot.sound]
+MATCHED KautzThree.powers_count | axioms [propext, Classical.choice, Quot.sound]
+MATCHED KautzThree.actual_exponential_difference | axioms [propext, Classical.choice, Quot.sound]
+MATCHED KautzThree.actual_collision_at_four | axioms [propext, Classical.choice, Quot.sound]
+MATCHED DirectedBall.boundary | axioms [propext, Classical.choice, Quot.sound]
+MATCHED DirectedBall.two_scale | axioms [propext, Classical.choice, Quot.sound]
+MATCHED DirectedBall.finite_exponent_transfer | axioms [propext, Classical.choice, Quot.sound]
+MATCHED DirectedBall.exponential_to_square_root | axioms [propext, Classical.choice, Quot.sound]
+MATCHED AlgebraicCentrality.complexKernelChain | axioms [propext, Classical.choice, Quot.sound]
+MATCHED AlgebraicCentrality.noComplexDiagonalization | axioms [propext, Classical.choice, Quot.sound]
+MATCHED AlgebraicCentrality.conjectureCounterexample | axioms [propext, Classical.choice, Quot.sound]
+[exit 0]
+Audited principal targets: {"GraphAndGrowth": 21}
