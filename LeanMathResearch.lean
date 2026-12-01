@@ -8,3 +8,7 @@ public import LeanMathResearch.ComplexObstruction
 public import LeanMathResearch.SICWords
 public import LeanMathResearch.KWReactiveMinimisation
 public import LeanMathResearch.KWFiniteCertificate
+public import LeanMathResearch.DirectedClocks
+public import LeanMathResearch.MarkedComplement
+public import LeanMathResearch.TwoPoleOrders
+public import LeanMathResearch.TwoPoleSeparation
