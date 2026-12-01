@@ -6,3 +6,5 @@ public import LeanMathResearch.KautzCollision
 public import LeanMathResearch.DirectedBall
 public import LeanMathResearch.ComplexObstruction
 public import LeanMathResearch.SICWords
+public import LeanMathResearch.KWReactiveMinimisation
+public import LeanMathResearch.KWFiniteCertificate

@@ -5,14 +5,39 @@ $ lake --version
 Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
 [exit 0]
 $ lake build
-ℹ [3386/3391] Replayed LeanMathResearch.DirectedBall
+ℹ [3386/3397] Replayed LeanMathResearch.DirectedBall
 info: LeanMathResearch/DirectedBall.lean:193:0: 'DirectedBall.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LeanMathResearch/DirectedBall.lean:194:0: 'DirectedBall.two_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LeanMathResearch/DirectedBall.lean:195:0: 'DirectedBall.finite_exponent_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LeanMathResearch/DirectedBall.lean:196:0: 'DirectedBall.exponential_to_square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
-✔ [3389/3391] Built LeanMathResearch.SICWords (3.4s)
-✔ [3390/3391] Built LeanMathResearch (1.5s)
-Build completed successfully (3391 jobs).
+ℹ [3391/3397] Built LeanMathResearch.PositiveRealization (2.6s)
+info: LeanMathResearch/PositiveRealization.lean:292:0: 'MarkedPositive.extract_internal_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/PositiveRealization.lean:293:0: 'MarkedPositive.marked_language_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3392/3397] Built LeanMathResearch.KWFiniteCertificate (3.1s)
+info: LeanMathResearch/KWFiniteCertificate.lean:94:0: 'KWCertificate.zero_language_iff_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/KWFiniteCertificate.lean:124:0: 'KWCertificate.equal_languages_iff_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/KWFiniteCertificate.lean:157:0: 'KWCertificate.bounded_minimisation_iff_finite_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3393/3397] Built LeanMathResearch.KWReactiveEncoding (3.9s)
+info: LeanMathResearch/KWReactiveEncoding.lean:161:0: 'KWInput.explicit_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/KWReactiveEncoding.lean:162:0: 'KWInput.transition_entry' depends on axioms: [propext, Quot.sound]
+info: LeanMathResearch/KWReactiveEncoding.lean:163:0: 'KWInput.dense_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/KWReactiveEncoding.lean:214:0: 'KWStorage.slots_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/KWReactiveEncoding.lean:215:0: 'KWStorage.dense_payload_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/KWReactiveEncoding.lean:307:0: 'PfaBits.normalized_binary_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/KWReactiveEncoding.lean:380:0: 'PfaBits.dense_binary_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/KWReactiveEncoding.lean:469:0: 'PfaBits.complete_binary_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3394/3397] Built LeanMathResearch.TwoLetterOrder (2.3s)
+info: LeanMathResearch/TwoLetterOrder.lean:295:0: 'TwoLetterOrder.normalized_two_letter_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/TwoLetterOrder.lean:296:0: 'TwoLetterOrder.scaled_two_letter_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/TwoLetterOrder.lean:297:0: 'TwoLetterOrder.two_letter_minimum_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3395/3397] Built LeanMathResearch.KWReactiveMinimisation (3.2s)
+info: LeanMathResearch/KWReactiveMinimisation.lean:174:0: 'KWBudget.semantic_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/KWReactiveMinimisation.lean:247:0: 'KWBudget.rational_machine_iff_real_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/KWReactiveMinimisation.lean:260:0: 'KWBudget.dyadic_input_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/KWReactiveMinimisation.lean:313:0: 'KWBudget.exact_dyadic_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanMathResearch/KWReactiveMinimisation.lean:338:0: 'KWBudget.valid_exact_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [3396/3397] Built LeanMathResearch (1.6s)
+Build completed successfully (3397 jobs).
 [exit 0]
 $ lake env lean -DwarningAsError=true LeanMathResearch/ComplexObstruction.lean
 [exit 0]
@@ -38,6 +63,37 @@ $ lake env lean -DwarningAsError=true LeanMathResearch/GraphClocks.lean
 $ lake env leanchecker --verbose LeanMathResearch.GraphClocks
 replaying LeanMathResearch.GraphClocks
 [exit 0]
+$ lake env lean -DwarningAsError=true LeanMathResearch/KWFiniteCertificate.lean
+'KWCertificate.zero_language_iff_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KWCertificate.equal_languages_iff_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KWCertificate.bounded_minimisation_iff_finite_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+[exit 0]
+$ lake env leanchecker --verbose LeanMathResearch.KWFiniteCertificate
+replaying LeanMathResearch.KWFiniteCertificate
+[exit 0]
+$ lake env lean -DwarningAsError=true LeanMathResearch/KWReactiveEncoding.lean
+'KWInput.explicit_machine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KWInput.transition_entry' depends on axioms: [propext, Quot.sound]
+'KWInput.dense_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KWStorage.slots_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KWStorage.dense_payload_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PfaBits.normalized_binary_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PfaBits.dense_binary_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PfaBits.complete_binary_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+[exit 0]
+$ lake env leanchecker --verbose LeanMathResearch.KWReactiveEncoding
+replaying LeanMathResearch.KWReactiveEncoding
+[exit 0]
+$ lake env lean -DwarningAsError=true LeanMathResearch/KWReactiveMinimisation.lean
+'KWBudget.semantic_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KWBudget.rational_machine_iff_real_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KWBudget.dyadic_input_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KWBudget.exact_dyadic_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KWBudget.valid_exact_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+[exit 0]
+$ lake env leanchecker --verbose LeanMathResearch.KWReactiveMinimisation
+replaying LeanMathResearch.KWReactiveMinimisation
+[exit 0]
 $ lake env lean -DwarningAsError=true LeanMathResearch/KautzCollision.lean
 [exit 0]
 $ lake env leanchecker --verbose LeanMathResearch.KautzCollision
@@ -48,6 +104,13 @@ $ lake env lean -DwarningAsError=true LeanMathResearch/OriginalProblem.lean
 $ lake env leanchecker --verbose LeanMathResearch.OriginalProblem
 replaying LeanMathResearch.OriginalProblem
 [exit 0]
+$ lake env lean -DwarningAsError=true LeanMathResearch/PositiveRealization.lean
+'MarkedPositive.extract_internal_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MarkedPositive.marked_language_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+[exit 0]
+$ lake env leanchecker --verbose LeanMathResearch.PositiveRealization
+replaying LeanMathResearch.PositiveRealization
+[exit 0]
 $ lake env lean -DwarningAsError=true LeanMathResearch/ResolventHeat.lean
 [exit 0]
 $ lake env leanchecker --verbose LeanMathResearch.ResolventHeat
@@ -57,6 +120,28 @@ $ lake env lean -DwarningAsError=true LeanMathResearch/SICWords.lean
 [exit 0]
 $ lake env leanchecker --verbose LeanMathResearch.SICWords
 replaying LeanMathResearch.SICWords
+[exit 0]
+$ lake env lean -DwarningAsError=true LeanMathResearch/TwoLetterOrder.lean
+'TwoLetterOrder.normalized_two_letter_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLetterOrder.scaled_two_letter_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoLetterOrder.two_letter_minimum_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+[exit 0]
+$ lake env leanchecker --verbose LeanMathResearch.TwoLetterOrder
+replaying LeanMathResearch.TwoLetterOrder
+[exit 0]
+$ lake env lean -DwarningAsError=true verification/AutomatonMinimisation.lean
+'PfaBits.complete_binary_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KWBudget.exact_dyadic_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KWBudget.dyadic_input_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KWBudget.valid_exact_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KWCertificate.equal_languages_iff_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KWCertificate.bounded_minimisation_iff_finite_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+MATCHED PfaBits.complete_binary_size | axioms [propext, Classical.choice, Quot.sound]
+MATCHED KWBudget.exact_dyadic_reduction | axioms [propext, Classical.choice, Quot.sound]
+MATCHED KWBudget.dyadic_input_reduction | axioms [propext, Classical.choice, Quot.sound]
+MATCHED KWBudget.valid_exact_instance | axioms [propext, Classical.choice, Quot.sound]
+MATCHED KWCertificate.equal_languages_iff_certificate | axioms [propext, Classical.choice, Quot.sound]
+MATCHED KWCertificate.bounded_minimisation_iff_finite_certificate | axioms [propext, Classical.choice, Quot.sound]
 [exit 0]
 $ lake env lean -DwarningAsError=true verification/GraphAndGrowth.lean
 'ResolventHeat.resolvent_zeros_force_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -110,4 +195,4 @@ MATCHED R47SICWords.all_words_iff_sic | axioms [propext, Classical.choice, Quot.
 MATCHED R47SICWords.stationary_all_words_iff_sic | axioms [propext, Classical.choice, Quot.sound]
 MATCHED R47SICWords.short_words_force_all_words | axioms [propext, Classical.choice, Quot.sound]
 [exit 0]
-Audited principal targets: {"GraphAndGrowth": 21, "SICWords": 3}
+Audited principal targets: {"AutomatonMinimisation": 6, "GraphAndGrowth": 21, "SICWords": 3}
