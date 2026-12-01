@@ -5,12 +5,14 @@ $ lake --version
 Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
 [exit 0]
 $ lake build
-ℹ [3386/3389] Replayed LeanMathResearch.DirectedBall
+ℹ [3386/3391] Replayed LeanMathResearch.DirectedBall
 info: LeanMathResearch/DirectedBall.lean:193:0: 'DirectedBall.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LeanMathResearch/DirectedBall.lean:194:0: 'DirectedBall.two_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LeanMathResearch/DirectedBall.lean:195:0: 'DirectedBall.finite_exponent_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
 info: LeanMathResearch/DirectedBall.lean:196:0: 'DirectedBall.exponential_to_square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
-Build completed successfully (3389 jobs).
+✔ [3389/3391] Built LeanMathResearch.SICWords (3.4s)
+✔ [3390/3391] Built LeanMathResearch (1.5s)
+Build completed successfully (3391 jobs).
 [exit 0]
 $ lake env lean -DwarningAsError=true LeanMathResearch/ComplexObstruction.lean
 [exit 0]
@@ -50,6 +52,11 @@ $ lake env lean -DwarningAsError=true LeanMathResearch/ResolventHeat.lean
 [exit 0]
 $ lake env leanchecker --verbose LeanMathResearch.ResolventHeat
 replaying LeanMathResearch.ResolventHeat
+[exit 0]
+$ lake env lean -DwarningAsError=true LeanMathResearch/SICWords.lean
+[exit 0]
+$ lake env leanchecker --verbose LeanMathResearch.SICWords
+replaying LeanMathResearch.SICWords
 [exit 0]
 $ lake env lean -DwarningAsError=true verification/GraphAndGrowth.lean
 'ResolventHeat.resolvent_zeros_force_heat' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -95,4 +102,12 @@ MATCHED AlgebraicCentrality.complexKernelChain | axioms [propext, Classical.choi
 MATCHED AlgebraicCentrality.noComplexDiagonalization | axioms [propext, Classical.choice, Quot.sound]
 MATCHED AlgebraicCentrality.conjectureCounterexample | axioms [propext, Classical.choice, Quot.sound]
 [exit 0]
-Audited principal targets: {"GraphAndGrowth": 21}
+$ lake env lean -DwarningAsError=true verification/SICWords.lean
+'R47SICWords.all_words_iff_sic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R47SICWords.stationary_all_words_iff_sic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R47SICWords.short_words_force_all_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+MATCHED R47SICWords.all_words_iff_sic | axioms [propext, Classical.choice, Quot.sound]
+MATCHED R47SICWords.stationary_all_words_iff_sic | axioms [propext, Classical.choice, Quot.sound]
+MATCHED R47SICWords.short_words_force_all_words | axioms [propext, Classical.choice, Quot.sound]
+[exit 0]
+Audited principal targets: {"GraphAndGrowth": 21, "SICWords": 3}

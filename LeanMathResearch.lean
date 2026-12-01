@@ -5,3 +5,4 @@ public import LeanMathResearch.DirectedShift
 public import LeanMathResearch.KautzCollision
 public import LeanMathResearch.DirectedBall
 public import LeanMathResearch.ComplexObstruction
+public import LeanMathResearch.SICWords
